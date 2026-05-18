@@ -1,0 +1,3 @@
+# Place your PDF file here.
+# The default expected filename is: sample.pdf
+# You can pass a different path with: python app.py "question" --pdf path/to/file.pdf
